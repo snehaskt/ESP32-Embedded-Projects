@@ -1,0 +1,16 @@
+#ifndef MAIN_TASK_COMMON_H_
+#define MAIN_TASK_COMMON_H_
+
+#define WIFI_APP_TASK_STACK_SIZE             4096
+#define WIFI_APP_TASK_PRIORITY               5
+#define WIFI_APP_TASK_CORE_ID                0
+
+#define HTTP_SERVER_TASK_STACK_SIZE          8192
+#define HTTP_SERVER_TASK_PRIORITY            (WIFI_APP_TASK_PRIORITY - 1)
+#define HTTP_SERVER_TASK_CORE_ID             0
+
+#define HTTP_SERVER_MONITOR_STACK_SIZE       4096
+#define HTTP_SERVER_MONITOR_PRIORITY         (HTTP_SERVER_TASK_PRIORITY - 1)
+#define HTTP_SERVER_MONITOR_CORE_ID          0
+
+#endif /* MAIN_TASK_COMMON_H_ */
