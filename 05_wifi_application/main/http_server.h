@@ -3,6 +3,9 @@
 
 #include "freertos/FreeRTOS.h"
 
+#define OTA_UPDATE_PENDING 		0
+#define OTA_UPDATE_SUCCESSFUL 	1
+#define OTA_UPDATE_FAILED 		-1
 /**
  * Messages for the HTTP monitor
  */
@@ -13,7 +16,6 @@ typedef enum http_server_message
 	HTTP_MSG_WIFI_CONNECT_FAIL,
 	HTTP_MSG_OTA_UPDATE_SUCCESSFUL,
 	HTTP_MSG_OTA_UPDATE_FAILED,
-	HTTP_MSG_OTA_UPATE_INITIALIZED,
 } http_server_message_e;
 
 /**

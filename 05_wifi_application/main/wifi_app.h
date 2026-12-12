@@ -7,7 +7,7 @@
 #include "freertos/FreeRTOS.h"
 
 //wifi application settings
-#define WIFI_AP_SSID            "ESP32-AP"
+#define WIFI_AP_SSID            "ESP32-AP" //AP mode SSID
 #define WIFI_AP_PASSWORD        "esp32ap123" /* WPA2-PSK requires at least 8 chars */
 #define WIFI_AP_CHANNEL         1
 #define WIFI_AP_SSID_HIDDEN     0 //AP visible
